@@ -28,12 +28,18 @@ Cùng tham khảo top 70+ các câu khẩu hiệu hay trong trường học đư
 Ngoài ra còn có rất nhiều câu khẩu hiệu hay và ý nghĩa như là:
 
 ✓ Dân chủ - Kỷ cương – Tình thương – Trách nhiệm
+
 ✓ Không có học sinh yếu, chỉ có học sinh chưa chăm
+
 ✓ Đừng xấu hổ khi không biết, chỉ xấu hổ khi không học
+
 ✓ Mỗi ngày đến trường là một niềm vui
 ✓ Tôi yêu trường.....của chúng tôi
+
 ✓ Nơi nuôi dưỡng những ước mơ tuổi trẻ
+
 ✓ Học tập sáng tạo - Rèn luyện chăm ngoan - Vui chơi lành mạnh
+
 ✓ Chất lượng là danh dự của nhà trường
 ✓ Nơi khơi nguồn những ý tưởng sáng tạo của tuổi thơ
 ✓ Nơi biến những ước mơ của học sinh thành sự thật
